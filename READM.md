@@ -80,6 +80,6 @@
   <tbody>
     <tr>
       <td><li>aclnn调用</li></td>
-      <td><li>[test_aclnn_abs](./examples/test_aclnn_abs.cpp)</li></td>
-      <td>待进行abs计算的入参，公式中的input_i。</td>
-      <td>FLOAT、FLOAT16、DOUBLE、BFLOAT16、INT8、INT1
+      <td><li><a href="./examples/test_aclnn_abs.cpp">test_aclnn_abs</a></li></li></td>
+      <td><li>通过<a href="./docs/aclnnAbs.md">aclnnAbs</a>接口方式调用Abs算子。</li></td>
+  
