@@ -16,11 +16,7 @@
 
 - 算子功能：为输入张量的每一个元素取绝对值。
 
-- 计算公式：
-
-$$
-out_i=|input_i|
-$$
+- 计算公式：     $out_i=|input_i|$
 
 ## 参数说明
 
@@ -66,5 +62,5 @@ $$
 
 | 调用方式 | 调用样例                                                                   | 说明                                                           |
 |--------------|------------------------------------------------------------------------|--------------------------------------------------------------|
-| aclnn调用 | [test_aclnn_abs](./examples/test_aclnn_abs.cpp) | 通过[aclnnAbs](./docs/aclnnAbs.md)接口方式调用Abs算子。 |
+| <li>aclnn调用</li> | <li>[test_aclnn_abs](./examples/test_aclnn_abs.cpp)</li> | <li>通过[aclnnAbs](./docs/aclnnAbs.md)接口方式调用Abs算子。</li> <br><b><li>测试案列</li><b>|
 | 图模式调用 | [test_geir_abs](./examples/test_geir_abs.cpp)   | 通过[算子IR](./op_graph/abs_proto.h)构图方式调用Abs算子。 |
