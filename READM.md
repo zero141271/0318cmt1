@@ -37,7 +37,7 @@
     </tr></thead>
   <tbody>
     <tr>
-      <td>self</td>
+      <td><li>self<li></td>
       <td>输入</td>
       <td>待进行abs计算的入参，公式中的input_i。</td>
       <td>FLOAT、FLOAT16、DOUBLE、BFLOAT16、INT8、INT16、INT32、INT64、UINT8、BOOL</td>
@@ -64,3 +64,22 @@
 |--------------|------------------------------------------------------------------------|--------------------------------------------------------------|
 | <li>aclnn调用</li> | <li>[test_aclnn_abs](./examples/test_aclnn_abs.cpp)</li> | <li>通过[aclnnAbs](./docs/aclnnAbs.md)接口方式调用Abs算子。</li> <br><b><li>测试案列</li><b>|
 | 图模式调用 | [test_geir_abs](./examples/test_geir_abs.cpp)   | 通过[算子IR](./op_graph/abs_proto.h)构图方式调用Abs算子。 |
+<table style="undefined;table-layout: fixed; width: 980px"><colgroup>
+  <col style="width: 100px">
+  <col style="width: 150px">
+  <col style="width: 280px">
+  <col style="width: 330px">
+  <col style="width: 120px">
+  </colgroup>
+  <thead>
+    <tr>
+      <th>调用方式</th>
+      <th>调用样式</th>
+      <th>说明</th>
+    </tr></thead>
+  <tbody>
+    <tr>
+      <td><li>aclnn调用</li></td>
+      <td><li>[test_aclnn_abs](./examples/test_aclnn_abs.cpp)</li></td>
+      <td>待进行abs计算的入参，公式中的input_i。</td>
+      <td>FLOAT、FLOAT16、DOUBLE、BFLOAT16、INT8、INT1
