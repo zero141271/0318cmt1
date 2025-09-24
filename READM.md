@@ -82,6 +82,8 @@
       <td><li>aclnn调用</li></td>
       <td><li><a href="./examples/test_aclnn_abs.cpp">test_aclnn_abs</a></li></li></td>
       <td><li>通过<a href="./docs/aclnnAbs.md">aclnnAbs</a>接口方式调用Abs算子。</li></td>
-  </tr>
+ </tr>
     <tr>
-  <tb></td>
+      <td>图模式调用</td>
+      <td><a href="./examples/test_geir_abs.cpp">test_geir_abs</a></td>
+      <td>通过<a href="./op_graph/abs_proto.h">算子IR</a>构图方式调用Abs算子。</td>
