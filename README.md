@@ -39,3 +39,37 @@
     </tr>
   </tbody>
 </table>
+
+
+
+
+<table style="width: 1000px; table-layout: fixed; border-collapse: collapse;">
+  <colgroup>
+    <col style="width: 150px;">
+    <col style="width: 100px;">
+    <col style="width: 250px;">
+    <col style="width: 200px;">
+    <col style="width: 150px;">
+    <col style="width: 150px;">
+  </colgroup>
+  <thead>
+    <tr style="background: #f0f0f0;">
+      <th style="border: 1px solid #ccc; padding: 10px;">平台</th>
+      <th style="border: 1px solid #ccc; padding: 10px;">日更量</th>
+      <th style="border: 1px solid #ccc; padding: 10px;">最佳时段</th>
+      <th style="border: 1px solid #ccc; padding: 10px;">内容形式</th>
+      <th style="border: 1px solid #ccc; padding: 10px;">互动率</th>
+      <th style="border: 1px solid #ccc; padding: 10px;">备注说明</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #ccc; padding: 10px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">知乎</td>
+      <td style="border: 1px solid #ccc; padding: 10px;">2篇</td>
+      <td style="border: 1px solid #ccc; padding: 10px;">09:00, 21:00</td>
+      <td style="border: 1px solid #ccc; padding: 10px;">技术长文</td>
+      <td style="border: 1px solid #ccc; padding: 10px;">3.2%</td>
+      <td style="border: 1px solid #ccc; padding: 10px;">SEO效果极佳</td>
+    </tr>
+  </tbody>
+</table>
